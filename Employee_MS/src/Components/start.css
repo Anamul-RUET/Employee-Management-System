@@ -1,0 +1,47 @@
+/* Full-page soft gradient background with subtle shapes */
+.start-bg {
+  min-height: 100vh;
+  padding: 24px;
+  background:
+    radial-gradient(1200px 1200px at 10% 10%, #dbeafe 0 35%, transparent 36%),
+    radial-gradient(1000px 1000px at 90% 15%, #dcfce7 0 28%, transparent 29%),
+    linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+/* Glassy card with soft shadow */
+.start-card {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow:
+    0 10px 30px rgba(2, 6, 23, 0.08),
+    inset 0 1px 0 rgba(255,255,255,0.6);
+}
+
+/* Gradient buttons */
+.btn-gradient-indigo {
+  background: linear-gradient(90deg, #6366f1, #3b82f6);
+  border: none;
+  color: #fff;
+  transition: transform .15s ease, filter .15s ease, box-shadow .15s ease;
+}
+.btn-gradient-emerald {
+  background: linear-gradient(90deg, #10b981, #22c55e);
+  border: none;
+  color: #fff;
+  transition: transform .15s ease, filter .15s ease, box-shadow .15s ease;
+}
+
+/* Hover/tap interactions */
+.btn-gradient-indigo:hover,
+.btn-gradient-emerald:hover {
+  filter: brightness(0.97);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(2, 6, 23, 0.08);
+}
+.btn-gradient-indigo:active,
+.btn-gradient-emerald:active {
+  transform: translateY(0);
+  filter: brightness(0.95);
+}
