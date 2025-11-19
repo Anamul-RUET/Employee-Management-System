@@ -2,6 +2,7 @@ import express from "express";
 import cors from 'cors'
 import { adminRouter } from "./Routes/AdminRoute.js";
 import { EmployeeRouter } from "./Routes/EmployeeRoute.js";
+import { RequestRouter } from "./Routes/RequestRouter.js";
 import Jwt from "./utils/jwt.js";
 import cookieParser from "cookie-parser";
 import con from "./utils/db.js";
@@ -28,6 +29,7 @@ app.use(express.json())
 app.use(cookieParser())
 app.use('/auth', adminRouter)
 app.use('/employee', EmployeeRouter)
+app.use('/request', RequestRouter);
 app.use(express.static('Public'))
 
 const verifyUser = (req, res, next) => {

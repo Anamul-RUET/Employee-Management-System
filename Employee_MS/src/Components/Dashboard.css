@@ -1,21 +1,28 @@
 .sidebar {
   width: 240px;
+  background-color: #000 !important; /* Pure black */
+  color: #fff !important;
   transition: all 0.3s ease;
 }
 
+/* Sidebar links */
 .nav-link {
+  color: #ccc !important;
   transition: all 0.2s ease-in-out;
   font-weight: 500;
 }
 
 .nav-link:hover {
-  background: rgba(255, 255, 255, 0.1);
+  background: #333 !important; /* dark gray hover */
+  color: #fff !important;
 }
 
 .active-link {
-  background: #0d6efd !important;
+  background: #0d6efd !important; /* Bootstrap primary blue for active */
   font-weight: 600;
+  color: #fff !important;
 }
+
 
 .topbar {
   z-index: 1000;

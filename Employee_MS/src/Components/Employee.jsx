@@ -40,6 +40,7 @@ const Employee = () => {
         <table className="table">
           <thead>
             <tr>
+              <th>id</th>
               <th>Name</th>
               <th>Image</th>
               <th>Email</th>
@@ -51,6 +52,7 @@ const Employee = () => {
           <tbody>
             {employee.map((e) => (
               <tr>
+                <td>{e.id}</td>
                 <td>{e.name}</td>
                 <td>
                   <img

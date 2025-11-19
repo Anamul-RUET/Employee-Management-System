@@ -326,5 +326,10 @@ router.get('/get_profile', (req, res) => {
     });
 });
 
+// Get all admins/managers
+// Get admin info by id (or just get first admin)
+
+
+
 
 export { router as adminRouter };
